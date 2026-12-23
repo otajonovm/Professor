@@ -1,0 +1,8 @@
+{
+  "name": "Gidro-Vulqon Ilmiy Portfeli — Professor Akademik Dossier",
+  "description": "Geologiya va mineralogiya fanlari doktori, Professor, HYDROENGEO DM sobiq direktori, Butun jahon ekologiya akademiyasi akademigi va Gubkin mukofoti sovrindorining interaktiv 3D va AI ilmiy portfeli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
